@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Task Manager</title>
+    <link rel="stylesheet" href="index.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="card">
+        <div class="header">
+          <div>
+            <p class="eyebrow">Productivity</p>
+            <h1>Task Manager</h1>
+          </div>
+          <div class="pill">Stay on top of your day</div>
+        </div>
+
+        <form id="task-form" class="task-form">
+          <input
+            id="task-input"
+            type="text"
+            placeholder="What needs to be done?"
+            maxlength="80"
+            autocomplete="off"
+            required
+          />
+          <input id="task-date" type="date" />
+          <button type="submit">Add Task</button>
+        </form>
+
+        <div class="toolbar">
+          <select id="filter" aria-label="Filter tasks">
+            <option value="all">All tasks</option>
+            <option value="active">Active</option>
+            <option value="completed">Completed</option>
+          </select>
+          <button id="clear-completed" class="ghost-btn" type="button">Clear completed</button>
+        </div>
+
+        <div id="stats" class="stats" aria-live="polite"></div>
+        <ul id="task-list" class="task-list"></ul>
+      </section>
+    </main>
+
+    <script src="index.js"></script>
+  </body>
+</html>
